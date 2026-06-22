@@ -16,7 +16,9 @@ public class Categoria {
     private List<Producto> productos;
 
 
-    
+    public Categoria() {
+    }
+
     public Categoria(Object object) {
         //TODO Auto-generated constructor stub
     }
