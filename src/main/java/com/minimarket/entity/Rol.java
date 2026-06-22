@@ -4,7 +4,8 @@ import jakarta.persistence.*;
 import java.util.Set;
 
 @Entity
-public class Rol {
+public class Rol implements java.io.Serializable {
+    private static final long serialVersionUID = 1L;
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -14,6 +15,9 @@ public class Rol {
 
     @ManyToMany(mappedBy = "roles")
     private Set<Usuario> usuarios;
+
+    public Rol() {
+    }
 
     public Rol(String nombre) {
         this.nombre = nombre;

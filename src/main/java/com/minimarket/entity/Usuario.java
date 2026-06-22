@@ -4,7 +4,8 @@ import jakarta.persistence.*;
 import java.util.Set;
 
 @Entity
-public class Usuario {
+public class Usuario implements java.io.Serializable {
+    private static final long serialVersionUID = 1L;
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
